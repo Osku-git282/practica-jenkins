@@ -60,5 +60,10 @@ pipeline {
                 sh 'docker image prune -f'
             }
         }
+        stage('Versión 2 de la automatización') {
+            steps {
+                echo 'Este stage se ha añadido con un commit al Jenkinsfile'
+            }
+        }
     }
 }
